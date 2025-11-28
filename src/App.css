@@ -1,0 +1,39 @@
+.input-group input {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;              /* ✅ FIXED */
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px #667eea70;
+}
+
+/* Login Button */
+.btn-login {
+  width: 100%;
+  margin-top: 18px;
+  padding: 11px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.demo-text {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #777;
+}
